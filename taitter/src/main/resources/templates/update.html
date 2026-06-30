@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/common/common.css">
+    <link rel="stylesheet" href="css/update.css">
+    <title>更新画面</title>
+</head>
+
+<body>
+    <div id="map">
+        <h1>更新する情報を入力してください</h1>
+        <form action="update" method="post" th:object="${update}">
+            <p>新規ユーザー名、パスワードは入力がない場合は変更されません。</p>
+            <p th:if="${msg}" th:text="${msg}" class="error"></p>
+            <input type="hidden" th:field="*{befUserName}">
+            <div>
+                <span>新規ユーザー名</span><br>
+                <input type="text" th:field="*{aftUserName}" placeholder="例)axiz">
+            </div>
+            <div>
+                <span>パスワード</span><br>
+                <input type="password" th:field="*{newpassword}"
+                    th:attr="placeholder=${#fields.hasErrors('newpassword')} ? ${#fields.errors('newpassword')[0]} : ''">
+            </div>
+            <div>
+                <span>自己紹介</span><br>
+                <textarea th:field="*{userIntro}">
+
+                </textarea>
+            </div>
+
+            <div id="buttons">
+                <button name="yes" id="yes">更新する</button>
+                <button name="no" id="no">キャンセル</button>
+            </div>
+    </div>
+    </form>
+</body>
+
+</html>

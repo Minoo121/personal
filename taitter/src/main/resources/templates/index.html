@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/index.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/common/common.css">
+    <title>ログイン</title>
+</head>
+
+<body>
+    <header>
+
+        <section>
+            <h1>Taitterへようこそ</h1>
+            <p th:if="${msg}" th:text="${msg}" class="error"></p>
+            <form action="login" method="post" th:object="${login}">
+                <p>
+                <div class="textfield">
+                    <span>ユーザー名</span>
+                    <span class="req">※必須</span><br>
+                </div>
+                <input type="text" th:field="*{userName}" th:attr="placeholder=${#fields.hasErrors('userName')} ? ${#fields.errors('userName')[0]} : '例)axiz'">
+                </p>
+                <p>
+                <div class="textfield">
+                    <span>パスワード</span>
+                    <span class="req">※必須</span><br>
+                </div>
+                <input type="password" th:field="*{password}"   th:attr="placeholder=${#fields.hasErrors('password')} ? ${#fields.errors('password')[0]} : ''" >
+                </p>
+                <p id="new_brock">
+                    <button name="new" id="new">新規登録の方はこちら</button>
+                </p>
+                <p>
+                    <button name="login" id="login">ログイン</button>
+                </p>
+            </form>
+        </section>
+    </header>
+    <main>
+        <img src="img/Icon.png" alt="アイコン" height="300px" width="300px">
+    </main>
+</body>
+
+</html>

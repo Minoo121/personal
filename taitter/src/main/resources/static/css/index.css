@@ -1,0 +1,84 @@
+/*  */
+/* Id */
+/*  */
+
+#new_brock {
+    text-align: right;
+    margin: 0px;
+}
+
+#new {
+    margin: 0px;
+    padding-top: 0px;
+    background: none;
+    border: none;
+    border-bottom: 1px solid blue;
+    color: blue;
+}
+
+#login {
+    background-color: black;
+    font-size: large;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 10px;
+}
+
+/*  */
+/* タグ */
+/*  */
+body {
+    display: flexbox;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+
+
+
+header {
+    flex: 1;
+    flex-direction: column;
+    padding: 5px auto;
+    text-align: center;
+}
+
+main {
+    flex: 2;
+    text-align: center;
+}
+
+input {
+    border: 2px solid black;
+    border-radius: 10px;
+    height: 30px;
+    width: 250px;
+}
+
+form {
+    margin-top: 0px;
+}
+
+/*  */
+/* クラス */
+/*  */
+
+.textfield{
+    font-weight: bold;
+}
+
+.textfield .req {
+    margin-left: 100px;
+}

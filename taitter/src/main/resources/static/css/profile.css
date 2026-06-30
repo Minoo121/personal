@@ -1,0 +1,106 @@
+/*  */
+/* id */
+/*  */
+
+#profiletab {
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+#intro {
+    white-space: pre-wrap;
+}
+
+#userprofile {
+    width: 100%;
+}
+
+#postContent {
+    white-space: pre-wrap;
+}
+
+#search {
+    margin-top: 5px;
+    border-radius: 20px;
+    background-color: black;
+    font-weight: bolder;
+    color: white;
+    height: 50px;
+    width: 800px;
+}
+
+#goods img {
+    width: 20px;
+    height: auto;
+}
+
+#field {
+    margin: 0px auto;
+    border: none;
+    width: 90%;
+    height: 65%;
+    overflow: auto;
+}
+
+#username {
+    font-size: 45px;
+}
+
+#deletebutton {
+    background-color: white;
+    border: none;
+}
+
+#deletebutton span,
+#updatebutton span {
+    font-size: larger;
+}
+
+#deletebutton img,
+#updatebutton img {
+    width: 30px;
+    height: auto;
+}
+
+
+
+#updatebutton {
+    background-color: white;
+    border: none;
+}
+
+
+/*  */
+/* クラス  */
+/*  */
+
+.posts {
+    margin-bottom: 30px;
+    width: 100%;
+    border-bottom: 1px solid black;
+}
+
+.tr1-1 {
+    width: 10px;
+}
+
+.tr2-1 {
+    padding: 20px 0px;
+}
+
+
+.tr1-3 {
+    text-align: right;
+}
+
+.update {
+    text-align: right;
+    padding-right: 50px;
+}
+
+.product {
+    border: none;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    margin: 30px;
+}

@@ -1,0 +1,27 @@
+.error {
+    color: red;
+}
+
+.req {
+    color: red;
+}
+
+html {
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.notpost {
+    display: flexbox;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0px;
+    text-align: center;
+
+}
